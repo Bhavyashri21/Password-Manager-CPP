@@ -1,0 +1,14 @@
+# Build output
+build/
+*.exe
+*.out
+password_manager
+
+# Data files (contain user passwords - never commit)
+data/users.txt
+data/*_passwords.txt
+
+# IDE files
+.vscode/
+.idea/
+*.swp
